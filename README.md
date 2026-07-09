@@ -144,7 +144,8 @@ R1# show ip ospf
 ```
 
 ![R1 Default Router ID](R1_router_id_ospf.png)
-![R2 Default Router ID](R2_router_id_ospf.png)
+![R2 Router ID – Area 10 and Area 20](R2_router_id_ospf.png)
+![R2 Router ID – Area 0 Backbone](R2.1_router_id_ospf.png)
 ![R3 Default Router ID](R3_router_id_ospf.png)
 
 ### Method 2 – Loopback Interface
@@ -278,7 +279,8 @@ All neighbors confirmed in **FULL** state, indicating successful OSPF adjacency 
 |---|---|---|
 | 1 | topology_overview | Full Packet Tracer topology |
 | 2 | R1_router_id_ospf | R1 default Router ID via show ip ospf |
-| 3 | R2_router_id_ospf | R2 default Router ID via show ip ospf |
+| 3 | R2_router_id_ospf | R2 Router ID – Area 10 and Area 20 |
+| 3.1 | R2.1_router_id_ospf | R2 Router ID – Area 0 Backbone |
 | 4 | R3_router_id_ospf | R3 default Router ID via show ip ospf |
 | 5 | R1_interface_status | R1 show ip interface brief |
 | 6 | R2_interface_status | R2 show ip interface brief |
