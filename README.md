@@ -40,7 +40,7 @@ Area 10                    Area 0                   Area 20
 - **Area 20**: R2–R3 (Serial WAN link), R3–SW3 (LAN)
 - **R2 is the ABR (Area Border Router)** — connects Area 10, Area 0, and Area 20
 
-![Topology Overview](screenshots/topology_overview.png)
+![Topology Overview](topology_overview.png)
 
 ---
 
@@ -143,9 +143,9 @@ No manual configuration. OSPF automatically selects the highest active interface
 R1# show ip ospf
 ```
 
-![R1 Default Router ID](screenshots/R1_router_id_ospf.png)
-![R2 Default Router ID](screenshots/R2_router_id_ospf.png)
-![R3 Default Router ID](screenshots/R3_router_id_ospf.png)
+![R1 Default Router ID](R1_router_id_ospf.png)
+![R2 Default Router ID](R2_router_id_ospf.png)
+![R3 Default Router ID](R3_router_id_ospf.png)
 
 ### Method 2 – Loopback Interface
 
@@ -192,11 +192,11 @@ R1# show interfaces ser0/1/0
 R1# show ip ospf interface brief
 ```
 
-![R1 GigabitEthernet Default Bandwidth](screenshots/R1_gig_bandwidth_default.png)
-![R1 Serial Default Bandwidth](screenshots/R1_ser_bandwidth_default.png)
-![R1 OSPF Interface Cost Default](screenshots/R1_ospf_interface_cost_default.png)
-![R2 OSPF Interface Cost Default](screenshots/R2_ospf_interface_cost_default.png)
-![R3 OSPF Interface Cost Default](screenshots/R3_ospf_interface_cost_default.png)
+![R1 GigabitEthernet Default Bandwidth](R1_gig_bandwidth_default.png)
+![R1 Serial Default Bandwidth](R1_ser_bandwidth_default.png)
+![R1 OSPF Interface Cost Default](R1_ospf_interface_cost_default.png)
+![R2 OSPF Interface Cost Default](R2_ospf_interface_cost_default.png)
+![R3 OSPF Interface Cost Default](R3_ospf_interface_cost_default.png)
 
 ### Routing Table – Before Bandwidth Change
 
@@ -204,7 +204,7 @@ R1# show ip ospf interface brief
 R1# show ip route
 ```
 
-![R1 Routing Table Before](screenshots/R1_routing_table_before.png)
+![R1 Routing Table Before](R1_routing_table_before.png)
 
 ### Bandwidth Change
 
@@ -228,9 +228,9 @@ R1# show interfaces ser0/1/0
 R1# show ip ospf interface brief
 ```
 
-![R1 GigabitEthernet Bandwidth Changed](screenshots/R1_gig_bandwidth_changed.png)
-![R1 Serial Bandwidth Changed](screenshots/R1_ser_bandwidth_changed.png)
-![R1 OSPF Interface Cost After](screenshots/R1_ospf_interface_cost_after.png)
+![R1 GigabitEthernet Bandwidth Changed](R1_gig_bandwidth_changed.png)
+![R1 Serial Bandwidth Changed](R1_ser_bandwidth_changed.png)
+![R1 OSPF Interface Cost After](R1_ospf_interface_cost_after.png)
 
 ### Routing Table – After Bandwidth Change
 
@@ -238,7 +238,7 @@ R1# show ip ospf interface brief
 R1# show ip route
 ```
 
-![R1 Routing Table After](screenshots/R1_routing_table_after.png)
+![R1 Routing Table After](R1_routing_table_after.png)
 
 ---
 
@@ -252,9 +252,9 @@ R2# show ip interface brief
 R3# show ip interface brief
 ```
 
-![R1 Interface Status](screenshots/R1_interface_status.png)
-![R2 Interface Status](screenshots/R2_interface_status.png)
-![R3 Interface Status](screenshots/R3_interface_status.png)
+![R1 Interface Status](R1_interface_status.png)
+![R2 Interface Status](R2_interface_status.png)
+![R3 Interface Status](R3_interface_status.png)
 
 ### Neighbor Adjacency – FULL State Confirmed
 
@@ -266,9 +266,9 @@ R3# show ip ospf neighbor
 
 All neighbors confirmed in **FULL** state, indicating successful OSPF adjacency and database synchronization.
 
-![R1 Neighbor Table](screenshots/R1_neighbor_table.png)
-![R2 Neighbor Table](screenshots/R2_neighbor_table.png)
-![R3 Neighbor Table](screenshots/R3_neighbor_table.png)
+![R1 Neighbor Table](R1_neighbor_table.png)
+![R2 Neighbor Table](R2_neighbor_table.png)
+![R3 Neighbor Table](R3_neighbor_table.png)
 
 ---
 
@@ -310,8 +310,7 @@ All neighbors confirmed in **FULL** state, indicating successful OSPF adjacency 
 
 - [3-Router WAN Network](https://github.com/is-fishy/3-router-wan-network)
 - [Floating Static Routing Failover](https://github.com/is-fishy/floating-static-routing-failover)
-
-- ## Author
+- - ## Author
 
   Ibraheem
 
